@@ -1,0 +1,189 @@
+{
+  "crawl": {
+    "enable": true,
+    "exclude": "",
+    "github": {
+      "enable": false,
+      "exclude": "",
+      "exclude_repos": [],
+      "pages": 2,
+      "push_to": []
+    },
+    "google": {
+      "days": 7,
+      "enable": false,
+      "exclude": "",
+      "exclude_sites": [],
+      "limit": 100,
+      "push_to": []
+    },
+    "include_nodes": true,
+    "max_fails": 5,
+    "pages": [],
+    "persist": {
+      "nodes": "",
+      "subscribe": ""
+    },
+    "repositories": [],
+    "scripts": [],
+    "task": {
+      "exclude": "",
+      "include": "",
+      "rename": ""
+    },
+    "telegram": {
+      "channels": {
+        "MetaFetchNodes": {
+          "exclude": "",
+          "include": "",
+          "push_to": [
+            "free"
+          ],
+          "task": {
+            "rename": ""
+          }
+        },
+        "freenodedaily": {
+          "exclude": "",
+          "include": "",
+          "push_to": [
+            "free"
+          ],
+          "task": {
+            "rename": ""
+          }
+        },
+        "jcnode": {
+          "exclude": "",
+          "include": "",
+          "push_to": [
+            "free"
+          ],
+          "task": {
+            "rename": ""
+          }
+        },
+        "jichangcha": {
+          "exclude": "",
+          "include": "",
+          "push_to": [
+            "free"
+          ],
+          "task": {
+            "rename": ""
+          }
+        }
+      },
+      "enable": true,
+      "exclude": "",
+      "pages": 3
+    },
+    "twitter": {
+      "enable": false,
+      "users": {}
+    },
+    "yandex": {
+      "days": 3,
+      "enable": false,
+      "exclude": "",
+      "exclude_sites": [],
+      "pages": 5,
+      "push_to": []
+    }
+  },
+  "groups": {
+    "free": {
+      "emoji": true,
+      "list_only": true,
+      "regularize": {
+        "digits": 2,
+        "enable": false,
+        "locate": true,
+        "residential": true
+      },
+      "targets": {
+        "clash": "free-clash",
+        "v2ray": "free-v2ray"
+      }
+    }
+  },
+  "sites": [
+    {
+      "name": "free18",
+      "subscribe": [
+        "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt"
+      ],
+      "domain": "",
+      "enable": true,
+      "rename": "",
+      "include": "",
+      "exclude": "",
+      "push_to": [
+        "free"
+      ],
+      "ignore_default_exclude": true,
+      "check_alive": true,
+      "max_rate": 2.5,
+      "count": 1,
+      "coupon": "",
+      "require_tls": false
+    },
+    {
+      "name": "metafetch",
+      "subscribe": [
+        "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.b64"
+      ],
+      "domain": "",
+      "enable": true,
+      "rename": "",
+      "include": "",
+      "exclude": "",
+      "push_to": [
+        "free"
+      ],
+      "ignore_default_exclude": true,
+      "check_alive": true,
+      "max_rate": 2.5,
+      "count": 1,
+      "coupon": "",
+      "require_tls": false
+    },
+    {
+      "name": "zhuhaiuk",
+      "subscribe": [
+        "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt"
+      ],
+      "domain": "",
+      "enable": true,
+      "rename": "",
+      "include": "",
+      "exclude": "",
+      "push_to": [
+        "free"
+      ],
+      "ignore_default_exclude": true,
+      "check_alive": true,
+      "max_rate": 2.5,
+      "count": 1,
+      "coupon": "",
+      "require_tls": false
+    }
+  ],
+  "storage": {
+    "base": "",
+    "domain": "",
+    "engine": "local",
+    "items": {
+      "free-clash": {
+        "file_id": "clash.yaml",
+        "folder_id": "",
+        "username": ""
+      },
+      "free-v2ray": {
+        "file_id": "v2ray.txt",
+        "folder_id": "",
+        "username": ""
+      }
+    }
+  }
+}

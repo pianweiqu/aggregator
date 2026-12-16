@@ -2,8 +2,8 @@ name: Daily Free Subscription
 
 on:
   schedule:
-    # 23:00 UTC = 06:00 Asia/Jakarta (next day)
-    - cron: "0 23 * * *"
+    # 23:17 UTC = 06:17 Asia/Jakarta (next day); avoid on-the-hour cron drops
+    - cron: "17 23 * * *"
   workflow_dispatch:
 
 permissions:
